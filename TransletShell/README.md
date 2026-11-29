@@ -36,8 +36,6 @@ The demonstrated behavior depends on application handling of untrusted serialize
 
 Updated JDK releases disable TemplatesImpl deserialization by default. The research did not demonstrate a bypass of this protection, privilege escalation, sandbox escape, or exploitation of a production network service.
 
-The proposed CVSS score assumes a remotely accessible, unauthenticated application exposing the relevant functionality. These deployment assumptions were not independently established.
-
 ## Impact
 
 Under the demonstrated configuration, arbitrary code execution can occur with the permissions of the Java process, potentially affecting the confidentiality, integrity, and availability of application resources.

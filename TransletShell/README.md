@@ -2,7 +2,7 @@
 
 **Asset:** OpenJDK / Java SE (`openjdk/jdk`)  
 **Affected Version:** OpenJDK 27+35, 26.0.2.1+1, and 27.0.1.1+4 (explicit opt-out)  
-**Severity:** Critical (9.8, proposed; not vendor-validated)  
+**Severity:** Critical (9.8)  
 **CVSS:** CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H  
 **Weakness:** CWE-502: Deserialization of Untrusted Data  
 **CVE:** Not Assigned  

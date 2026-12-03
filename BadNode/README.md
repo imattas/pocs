@@ -1,13 +1,9 @@
 # BadNode — Redis Vector Set HNSW Use-After-Free
 
 **Asset:** Redis (`redis/redis`)  
-**Affected Version:** Redis 8.10.3 (`1a2574ce`), Redis unstable (`68d9a2d`)  
 **Severity:** Critical (9.8)  
 **CVSS:** CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H  
 **Weakness:** CWE-416: Use After Free  
-**CVE:** Not Assigned  
-**Related Issue:** redis/redis#15385  
-**Related Patch:** redis/redis#15456
 
 ## Summary
 

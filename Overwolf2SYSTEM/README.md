@@ -1,11 +1,10 @@
 # Overwolf2SYSTEM
 
 **Asset:** Overwolf (`OverwolfUpdater` Windows Service)  
-**Affected Version:** 0.304.0.11  
-**Severity:** High (CVSS score not established)  
-**CVSS:** Not assessed  
+**Severity:** High (8.5)  
+**CVSS:** CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/AU:Y
 **Weakness:** CWE-347: Improper Verification of Cryptographic Signature; CWE-863: Incorrect Authorization  
-**CVE:** Not Assigned
+
 
 ## Summary
 
@@ -33,23 +32,12 @@ Because certificate Subject names alone do not establish authenticity, an untrus
 
 ## Preconditions and Limitations
 
-Exploitation requires Overwolf 0.304.0.11 and its `OverwolfUpdater` service to be installed on a Windows system. The attacker must already have local code execution as a standard user but does not require administrative privileges.
-
-The vulnerable behavior depends on permissive service-start permissions, insufficient certificate authentication, and execution of a user-selected file by the privileged service.
-
-The finding was confirmed on Windows 11 with Overwolf 0.304.0.11. Other releases were not independently assessed, so the vulnerability should not be assumed to affect every Overwolf version.
-
-The supplied PoC documentation includes a SYSTEM identity proof and describes an additional interactive command-prompt payload. The original execution log confirms SYSTEM execution; the later interactive payload behavior is documented but not independently established by that original log.
-
-The source report identifies the vulnerability as patched but does not provide the exact fixed version.
+- Exploitation requires Overwolf 0.304.0.11 and its `OverwolfUpdater` service to be installed on a Windows system. The attacker must already have local code execution as a standard user but does not require administrative privileges.
+- The vulnerable behavior depends on permissive service-start permissions, insufficient certificate authentication, and execution of a user-selected file by the privileged service.
 
 ## Impact
 
-A standard local user can escalate privileges to `NT AUTHORITY\SYSTEM` by exploiting the updater service's insufficient authorization and signature validation.
-
-Successful exploitation permits execution of attacker-controlled code with the privileges of the LocalSystem account, potentially compromising the confidentiality, integrity, and availability of the affected Windows installation.
-
-The supplied reproduction evidence confirms SYSTEM-level execution on the assessed version. The vulnerability is local and does not independently provide remote access.
+A standard local user can escalate privileges to `NT AUTHORITY\SYSTEM` by exploiting the updater service's insufficient authorization and signature validation. Successful exploitation permits execution of attacker-controlled code with the privileges of the LocalSystem account, potentially compromising the confidentiality, integrity, and availability of the affected Windows installation.
 
 ## References
 

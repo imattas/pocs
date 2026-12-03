@@ -34,7 +34,5 @@ Under the demonstrated configuration, arbitrary code execution can occur with th
 ## References
 
 * [OpenJDK Source Repository](https://github.com/openjdk/jdk)
-* [JDK-8384654](https://bugs.openjdk.org/browse/JDK-8384654)
 * [Java 27.0.1 Release Notes](https://www.oracle.com/java/technologies/javase/27-0-1-relnotes.html)
 * [CWE-502: Deserialization of Untrusted Data](https://cwe.mitre.org/data/definitions/502.html)
-* [OpenJDK Vulnerability Reporting Policy](https://openjdk.org/groups/vulnerability/report)

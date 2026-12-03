@@ -1,21 +1,13 @@
 # TransletShell
 
 **Asset:** OpenJDK / Java SE (`openjdk/jdk`)  
-**Affected Version:** OpenJDK 27+35, 26.0.2.1+1, and 27.0.1.1+4 (explicit opt-out)  
 **Severity:** Critical (9.8)  
 **CVSS:** CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H  
 **Weakness:** CWE-502: Deserialization of Untrusted Data  
-**CVE:** Not Assigned  
-**Vendor Tracking:** S3963620  
-**Vendor Status:** Intended behavior / Not classified as a new vulnerability
 
 ## Summary
 
-TransletShell documents security-sensitive deserialization behavior within OpenJDK's internal `TemplatesImpl` implementation.
-
-Controlled runtime testing demonstrated arbitrary code execution through XSLTC translet initialization using classes included in the JDK. Execution occurred with the operating-system privileges of the Java process.
-
-Updated JDK releases disable the relevant deserialization functionality by default. Oracle classified the explicitly re-enabled behavior as an intentional compatibility feature rather than a new security vulnerability.
+TransletShell documents security-sensitive deserialization behavior within OpenJDK's internal `TemplatesImpl` implementation. Controlled runtime testing demonstrated arbitrary code execution through XSLTC translet initialization using classes included in the JDK. Execution occurred with the operating-system privileges of the Java process. Updated JDK releases disable the relevant deserialization functionality by default. Oracle classified the explicitly re-enabled behavior as an intentional compatibility feature rather than a new security vulnerability.
 
 ## Steps to Reproduce
 
@@ -32,23 +24,12 @@ Updated JDK releases disable the relevant deserialization functionality by defau
 
 ## Preconditions and Limitations
 
-The demonstrated behavior depends on application handling of untrusted serialized Java objects and subsequent template processing.
-
-Updated JDK releases disable TemplatesImpl deserialization by default. The research did not demonstrate a bypass of this protection, privilege escalation, sandbox escape, or exploitation of a production network service.
+- The demonstrated behavior depends on application handling of untrusted serialized Java objects and subsequent template processing.
+- Updated JDK releases disable TemplatesImpl deserialization by default. The research did not demonstrate a bypass of this protection, privilege escalation, sandbox escape, or exploitation of a production network service.
 
 ## Impact
 
-Under the demonstrated configuration, arbitrary code execution can occur with the permissions of the Java process, potentially affecting the confidentiality, integrity, and availability of application resources.
-
-The impact is bounded by the application's existing privileges and environmental security controls.
-
-## Vendor Response
-
-The finding was privately reported to Oracle Security Alerts under tracking number `S3963620`.
-
-On November 25, 2026, Oracle determined that the reported behavior was documented and intentional when the compatibility functionality was explicitly enabled.
-
-No CVE was assigned.
+Under the demonstrated configuration, arbitrary code execution can occur with the permissions of the Java process, potentially affecting the confidentiality, integrity, and availability of application resources. The impact is bounded by the application's existing privileges and environmental security controls.
 
 ## References
 

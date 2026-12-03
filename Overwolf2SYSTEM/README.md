@@ -1,9 +1,9 @@
 # Overwolf2SYSTEM
 
-**Asset:** Overwolf (`OverwolfUpdater` Windows Service)
-**Severity:** High (8.5)
-**CVSS:** CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/AU:Y
-**Weakness:** CWE-347: Improper Verification of Cryptographic Signature; CWE-863: Incorrect Authorization
+**Asset:** Overwolf (`OverwolfUpdater` Windows Service) 
+**Severity:** High (8.5) 
+**CVSS:** CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/AU:Y 
+**Weakness:** CWE-347: Improper Verification of Cryptographic Signature; CWE-863: Incorrect Authorization 
 
 
 ## Summary
